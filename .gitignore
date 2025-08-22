@@ -1,0 +1,52 @@
+# .gitignore (generated)
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.eggs
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+
+# Databases
+db.sqlite3
+*.sqlite3
+
+# Django stuff:
+local_settings.py
+*.log
+
+# Media/uploads
+media/
+staticfiles/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Coverage & pytest
+htmlcov/
+.coverage
+.pytest_cache/
+
+# byte-compiled / distribution
+build/
+dist/
+
+# secrets (common)
+.env
+.env.*
